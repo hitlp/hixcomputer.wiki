@@ -11,8 +11,12 @@ Before you got deep into this madness dream, I recommend that you read some tech
 * https://eater.net/6502
 # Books
 There are also a lot of books important to develop this project. In special, I would recommend these:
+
 * Computer Organization and Architecture (10th Edition), STALLINGS [[link to Amazon.com](https://www.amazon.com/Computer-Organization-Architecture-William-Stallings/dp/0134101618/ref=sr_1_1?crid=2SLTIIEOIZQOX&keywords=william+stallings+computer+organization+and+architecture&qid=1583958561&sprefix=willian+stal%2Caps%2C267&sr=8-1)]
+
 * Structured Computer Organization (6th Edition), TANENBAUM [[link to Amazon.com](https://www.amazon.com/Structured-Computer-Organization-Andrew-Tanenbaum/dp/0132916525/ref=sr_1_1?crid=3CBISJ9LO8AYP&keywords=tanenbaum+structured+computer+organization&qid=1583958650&sprefix=tane%2Caps%2C378&sr=8-1)]
+
+* Fundamentals of Electric Circuits, SADIKU [[link to Amazon.com](https://www.amazon.com/Fundamentals-Electric-Circuits-Charles-Alexander/dp/0073380571/ref=sr_1_2?keywords=sadiku&qid=1584017429&sr=8-2)]
 
 # Datasheets
 This list contains the material of all datasheets used to develop this project. Maybe some datasheets are not included here due to your small importance or because I forgot to include then. But the most importants and relevants are:
